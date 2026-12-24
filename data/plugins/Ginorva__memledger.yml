@@ -2,5 +2,5 @@ url: https://github.com/Ginorva/memledger
 name: Ginorva/memledger
 category: memory
 description:
-  en: Gives AI a persistent memory of past decisions so it stops redoing finished work, reverting your fixes, and scanning the whole project every time.
-  zh: 给 AI 装上跨会话记忆，让它不再重复劳动、不再把改好的代码改回去、不再每次都全盘扫描项目。
+  en: 'Get faster, more accurate AI coding answers alongside any memory plugin: git autopsy, AST repo map, pre-edit regression checks, failure-to-recall, and contract suites.'
+  zh: '问同一个问题，花更少时间、一次拿到更准确答案：为任意记忆插件补齐 Git 翻车体检、AST 代码骨架、改前防倒车预检、报错秒召回与契约验证。'
